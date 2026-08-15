@@ -21,9 +21,12 @@
         <h2>IPSWICH UMBRELLA</h2>
         <p>CLIMATE HUB</p>
       </div>
+        <!-- The date col is superfluous as I can do that  -->
+        <!-- On the server or fill it in for them on the pg -->
+        <!-- And it lets the user input wrong dates -->
       <div class="col date-col">
         <label for="date">Date:</label>
-        <input type="text" id="date" name="date">
+        <input type="date" id="date" name="date">
       </div>
     </div>
 
@@ -37,9 +40,10 @@
         <label for="postcode">Postcode:</label>
         <input type="text" id="postcode" name="postcode">
       </div>
+      <!-- Turn this into a button to click for yes -->
       <div class="col visitor-col">
-        <label for="visitor">Previous Visitor? Y/N</label>
-        <input type="text" id="visitor" name="visitor">
+        <label for="visitor">Previous Visitor?</label>
+        <input type="checkbox" id="visitor" name="visitor">
       </div>
     </div>
 
@@ -60,6 +64,7 @@
         <label for="fault">Please give some details on the item and the fault/outcome hoped for:</label>
         <textarea id="fault" name="fault" rows="8"></textarea>
       </div>
+      <!-- Do I let the user pick just one? -->
       <div class="col item-types">
         <ul>
           <li><label><input type="checkbox" name="type" value="Electrical"> Electrical</label></li>
@@ -77,7 +82,7 @@
 
     <!-- Red Notice Banner -->
     <div class="red-banner">
-      BEFORE your item is repaired, PLEASE READ AND AGREE TO the terms of the disclaimer on the reverse of this form.
+      BEFORE your item is repaired, PLEASE READ AND AGREE TO the terms of the <a href="#disclaimer">disclaimer</a> on the reverse of this form.
     </div>
 
     <!-- Signatures & Evaluation -->
