@@ -1,5 +1,5 @@
 * {
-  box-sizing: border-box;
+  box-sizing: border-box; /* N: I could recap box sizing or ignore it*/
   margin: 0;
   padding: 0;
 }
@@ -8,7 +8,7 @@ body {
   font-family: Arial, sans-serif;
   background-color: #f4f4f4;
   padding: 20px;
-  display: flex;
+  display: flex; /* This whole page is a flexbox*/
   justify-content: center;
 }
 
@@ -36,8 +36,9 @@ body {
   border-right: 2px solid #000;
 }
 
-.col:last-child {
-  border-right: none;
+.col:last-child { /*:last child selects last item in the flexbox its in*/
+  /* Don't show the last border */
+  border-right: none; 
 }
 
 /* Form Fields Styling */
@@ -45,10 +46,12 @@ input[type="text"],
 input[type="email"], 
 textarea {
   width: 100%;
-  border: none;
+  /* border: none; */
+  /* border: 2px solid black; */
   outline: none;
   font-family: inherit;
-  background: transparent;
+  /* background: transparent; */
+  background-color: aquamarine;
 }
 
 textarea {
